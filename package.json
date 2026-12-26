@@ -1,0 +1,1 @@
+{"name":"hands-4-nature-africa","private":true,"type":"module","scripts":{"build":"node scripts/build.mjs"}}
